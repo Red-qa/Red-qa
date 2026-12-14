@@ -1,16 +1,16 @@
-## Hi there 👋
+# Привет, я Иван
 
-<!--
-**Red-qa/Red-qa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Учусь разработке: Git, GitHub и TypeScript.
 
-Here are some ideas to get you started:
+Люблю маленькие программы, которые делают одно дело хорошо.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Сейчас довожу игру «Угадай число» и пишу библиотеку translit.
+
+## Мои проекты
+
+- [guess-number](https://github.com/sanya-gh/guess-number) — игра «Угадай число» в терминале: режимы classic и quick, тексты в JSON, тесты
+- [translit](https://github.com/sanya-gh/translit) — кириллица латиницей, пять алфавитов на выбор
+
+## Сейчас учу
+
+GitHub Pages: скоро «Угадай число» откроется прямо в браузере.

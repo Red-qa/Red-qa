@@ -8,8 +8,8 @@
 
 ## Мои проекты
 
-- [guess-number](https://github.com/sanya-gh/guess-number) — игра «Угадай число» в терминале: режимы classic и quick, тексты в JSON, тесты
-- [translit](https://github.com/sanya-gh/translit) — кириллица латиницей, пять алфавитов на выбор
+- [guess-number](https://github.com/Red-qa/guess-number) — игра «Угадай число» в терминале: режимы classic и quick, тексты в JSON, тесты
+- [translit](https://github.com/Red-qa/translit) — кириллица латиницей, пять алфавитов на выбор
 
 ## Сейчас учу
 
